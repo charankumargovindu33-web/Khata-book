@@ -7,7 +7,7 @@
   "background_color": "#fff7ed",
   "theme_color": "#ea580c",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "Khata_Book_Icon.jpg", "sizes": "192x192", "type": "image/jpeg" },
+    { "src": "Khata_Book_Icon.jpg", "sizes": "512x512", "type": "image/jpeg" }
   ]
 }
